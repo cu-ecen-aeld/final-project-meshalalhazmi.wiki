@@ -7,6 +7,13 @@ The system initializes time from a dedicated hardware real-time clock (RTC) over
 
 Display updates are rate limited to once per minute to reduce power consumption and extend e-paper panel longevity
 
+
+## System Hardware Diagram
+
+![System Hardware Diagram](https://raw.githubusercontent.com/cu-ecen-aeld/final-project-meshalalhazmi/main/imgs/overview.png)
+
+
+
 # Motivation
 The goal of this project is to build a complete low-power embedded Linux system that works as a standalone digital clock and can be expanded in the future into more complex applications. Even though the Raspberry Pi Foundation Raspberry Pi 5 is more powerful than what is needed for a clock, it is a common and well-supported platform that is often used in real embedded products
 
