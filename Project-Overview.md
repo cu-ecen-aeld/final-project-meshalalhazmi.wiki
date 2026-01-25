@@ -65,4 +65,4 @@ Individual project
 Team member: Meshal Alhazmi 
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project Schedule](Schedule)
