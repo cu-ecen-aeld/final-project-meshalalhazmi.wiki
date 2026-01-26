@@ -22,9 +22,7 @@ Boot a custom Buildroot Linux image on Raspberry Pi 5 and verify basic hardware 
 **Definition of Done (DoD):**
 - Buildroot build completes successfully
 - System boots to shell on Raspberry Pi 5
-- `/dev/spidev*` exists
-- `/dev/rtc0` exists
-- Boot log is saved
+
 
 
 **Issues:**
