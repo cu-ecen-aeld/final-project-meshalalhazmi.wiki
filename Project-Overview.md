@@ -61,9 +61,9 @@ This project does not leverage code or components from other coursework or from 
 
 # Source Code Organization
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot  Repository will be hosted at  https://github.com/meshalalhazmi/ecea5307-final-buildroot
 
-ApplicationX code will be hosted in in a repository at [TBD]
+ApplicationX code will be hosted in a repository at [TBD]
 
 
 ## Team project members:
