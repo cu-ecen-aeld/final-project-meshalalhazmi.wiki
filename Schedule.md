@@ -26,9 +26,11 @@ Boot a custom Buildroot Linux image on Raspberry Pi 5 and verify basic hardware 
 - `/dev/rtc0` exists
 - Boot log is saved
 
+
 **Issues:**
-- Sprint 1: Boot Buildroot image on Raspberry Pi 5 (#1)
-- Sprint 1: Enable SPI and I2C support for external peripherals (#2)
+- Sprint 1: Boot Buildroot image on Raspberry Pi 5 (#1) – **Completed**
+- Sprint 1: Enable SPI and I2C support for external peripherals (#2) – In progress
+
 ---
 
 ## Sprint 2 – Hardware Integration and Display Output
