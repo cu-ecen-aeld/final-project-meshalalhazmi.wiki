@@ -27,7 +27,7 @@ Boot a custom Buildroot Linux image on Raspberry Pi 5 and verify basic hardware 
 
 **Issues:**
 - Sprint 1: Boot Buildroot image on Raspberry Pi 5 (#1) – **Completed**
-- Sprint 1: Enable SPI and I2C support for external peripherals (#2) – In progress
+- Sprint 1: Enable SPI and I2C support for external peripherals (#2) – **Completed**
 ---
 
 ## Sprint 2 – Hardware Integration and Display Output
@@ -53,8 +53,8 @@ Display the current time on the e-paper screen using the hardware RTC.
 
 **Issues:**
 
-- Issue 3: Sprint 2 - Integrate DS3231 for RTC and Verify Time Persistence #4 – not started
-- Issue 4: Sprint 2 - Display Time on E-Paper at Boot – not started
+- Issue 3: Sprint 2 - Integrate DS3231 for RTC and Verify Time Persistence #4 – In progress
+- Issue 4: Sprint 2 - Display Time on E-Paper at Boot – In progress
 
 
 ---
