@@ -53,8 +53,8 @@ Display the current time on the e-paper screen using the hardware RTC.
 
 **Issues:**
 
-- Issue 3: Sprint 2 - Integrate DS3231 for RTC and Verify Time Persistence #4 – In progress
-- Issue 4: Sprint 2 - Display Time on E-Paper at Boot – In progress
+- Issue 3: Sprint 2 - Integrate DS3231 for RTC and Verify Time Persistence #4  **Completed**
+- Issue 4: Sprint 2 - Display Time on E-Paper at Boot  **Completed** 
 
 
 ---
@@ -79,3 +79,8 @@ Add Wi-Fi connectivity, NTP synchronization, and finalize the system.
 - NTP successfully synchronizes system time
 - Display updates after time synchronization
 - Project documentation completed
+
+**Issues:**
+- Issue 5: Sprint 3 – Wi-Fi and NTP Support #6  -- not started --
+- Issue 6: Sprint 3 – System Integration and Finalization #7 -- in progress-- 
+
