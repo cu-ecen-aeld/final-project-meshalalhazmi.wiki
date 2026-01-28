@@ -61,9 +61,9 @@ This project does not leverage code or components from other coursework or from 
 
 # Source Code Organization
 
-Buildroot  Repository will be hosted at  https://github.com/meshalalhazmi/ecea5307-final-buildroot
+Buildroot  Repository  https://github.com/meshalalhazmi/ecea5307-final-buildroot
 
-ApplicationX code will be hosted in a repository at [TBD]
+Application https://github.com/meshalalhazmi/ecea5307-final-e-paper
 
 
 ## Team project members:
