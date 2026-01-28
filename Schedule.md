@@ -82,5 +82,5 @@ Add Wi-Fi connectivity, NTP synchronization, and finalize the system.
 
 **Issues:**
 - Issue 5: Sprint 3 – Wi-Fi and NTP Support #6  – **Completed**
-- Issue 6: Sprint 3 – System Integration and Finalization #7 -- in progress-- 
+- Issue 6: Sprint 3 – System Integration and Finalization #7 – **Completed**
 
