@@ -1,5 +1,7 @@
 Low-Power Embedded Linux Digital Clock Using E-Paper Display
 
+![System Hardware ](https://raw.githubusercontent.com/cu-ecen-aeld/final-project-meshalalhazmi/main/imgs/PXL_20260128_225948768.jpg)
+
 # Overview
 This project implements a low power, appliance style embedded Linux system designed to function as a standalone digital clock with deterministic boot behavior and minimal runtime overhead. The system is built using Buildroot and deployed on a Raspberry Pi 5 platform.
 
